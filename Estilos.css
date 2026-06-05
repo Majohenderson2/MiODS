@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+header{
+    width: 100%;
+    background-color: #0397d6 /*Celeste ONU*/;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5em;
+}
+header img{
+    width: 4em;
+    height: auto;
+    margin: 0 0 0 0.5em;
+    object-fit: cover;
+    display: block;
+}
+nav{
+    display:none;
+}
+.menu{
+display:flex;
+flex-direction:column;
+gap: 0.5em;
+margin: 0 0.5em 0 0;
+}
+
+.menu span{
+width:2em;
+height: .20em;
+background:white;
+border-radius:1em;
+}
+
+#portada{
+position:relative;
+width:100%;
+height:60vh;
+overflow:hidden;
+}
+
+#portada img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+filter: grayscale(100%);
+}
+
+#portada h1{
+left:50%;
+font-size:2.5em;
+font-weight: 700;
+}
+
+#portada h2{
+font-size:1.5em;
+}
+
+#portada div{
+position: absolute;
+height: 100%;
+align-content: center;
+text-align: center;
+width:100%;
+color: white;
+z-index: 1;
+}
+#formulario{
+    display: flex;
+    flex-direction: column;
+    background-color: #19486A;
+    padding: 1.2em;
+    border-radius: 0.8em;
+    color: white;
+    width:90%;
+    max-width:500px;
+    margin:4em auto;
+}
+#formulario h3{
+    margin: 1em 0em 0em 1em;
+    text-align: center;
+}
+#formulario input{
+    padding: 0.7em;
+    border-radius: 0.8em;
+    font-size: 1em;
+    margin-bottom: 0.5em;
+    margin-top: 1em;
+    text-align: center;
+}
+#tabletflex{
+    display: flex;
+    flex-direction: column;
+}
+#tipo-desigualdad{
+    padding: 0.7em;
+    border-radius: 0.8em;
+    font-size: 1em;
+    margin-bottom: 0.5em;
+    color: #0397d6 /*Celeste ONU*/;
+}
+button{
+    background-color: white;
+    color: #19486A;
+    padding: 0.5em;
+    border-radius: 2em ;
+    margin-top: 1em;
+    box-shadow: none;
+}
+button:hover{
+background-color: #0397d6 /*Celeste ONU*/;
+color: white;
+transition: ease 0.3s;
+}
+
+.datos{
+    text-align: center;
+    color: #19486A;
+    background-color: #b2d4ed;
+    padding: 4em;
+}
+
+.datos h3{
+    font-weight: 400;
+    margin: 1%;
+    margin-top: 1em;
+    font-size: 1.5em;
+}
+
+.datos h1{
+    font-size: 6em;
+    margin: 1%;
+    font-family: playfair display, serif;
+}
+.datos p{
+    font-family: playfair display, serif;
+    font-size: small;
+}
+#Mujer{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#educacion{
+text-align: center;
+color: rgb(53, 145, 211);
+padding: 4em 0.5em 4em 0.5em;
+background-color: #19486a;
+}
+#informacion{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+#informacion img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#informacion article{
+    position: relative
+}
+#informacion article:nth-of-type(4){
+    display: none;
+}
+#educacion h1{
+    font-size: 6em;
+    font-family: playfair display, serif;
+}
+
+#educacion p{
+    margin-bottom: 2em;
+}
+#educacion h3{
+    font-size: 1.5em;
+    font-weight: 400;
+}
+#educacion a{
+    display: inline-block;
+    margin-top: 2em;
+    color: white;
+    background-color: #0397d6;
+    padding: 0.8em;
+    border-radius: 2em;
+}
+#educacion a:hover{
+    background-color: white;
+    color: #0397d6;
+    transition: ease 0.3s;
+}
+
+#contenidos{
+    padding: 2em 1em;
+}
+#contenidos h2{
+    font-size: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+    color: #266c9f;
+}
+
+.contenedor-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.card{
+    border: 1px solid #19486A;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 1em;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card h3{
+    padding: 1em 1em 0.5em;
+    font-size: 1em;
+    margin-bottom: 0.2em;
+    color: #0397d6;
+}
+
+.card p{
+    padding: 0 1em;
+    line-height: 1.5;
+    margin-bottom: 1em;
+    font-size: 0.9em;
+    color: #19486A;
+}
+img.noaparece{
+    display: none;
+}
+.btn{
+    display: inline-block;
+    font-size: 0.9em;
+    margin-left: 1em;
+    padding: 0.4em 1.2em;
+    border: 1px solid #19486A;
+    background-color: #19486A;
+    border-radius: 999px;
+    text-decoration: none;
+    color: white;
+}
+.btn:hover{
+    background-color: white;
+    color: #19486A;
+    transition: ease 0.3s;
+    text-decoration: underline;
+}
+footer a img{
+    width: 2em;
+    height: auto;
+}
+
+footer{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: #19486A;
+  padding: 1em;
+}
+  
+#tecnologia{
+    display:none;
+}
+
+/* TABLET */
+@media all and (min-width:768px){
+    .menu{
+        display:none;
+    }
+
+    nav{
+        display:flex;
+        gap:1em;
+        margin-right:1em;
+    }
+
+    nav a{
+        color:white;
+        padding:0.5em 1em;
+        border:1px solid white;
+        border-radius:2em;
+    }
+
+    #portada{
+        height:70vh;
+    }
+
+    #portada h1{
+        font-size:3em;
+    }
+    
+    #tabletflex{
+        display: flex;
+    }
+    #informacion{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+    }
+    #informacion img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+    #informacion article:nth-of-type(2){
+        grid-row: span 2;
+    }
+    #informacion article:nth-of-type(4){
+        display: block;
+       grid-column: span 2;
+    }
+
+    #informacion article:nth-of-type(4) div{
+       position: absolute;
+       color: white;
+       bottom: 2em;
+       left: 1em;
+    }
+
+    .contenedor-cards{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:2em;
+    }
+    
+    .contenedor-cards article:nth-of-type(3){
+        grid-row: span 2;
+    }
+    img.noaparece{
+        display: none;
+    }
+
+    #tecnologia{
+        display:block;
+        overflow:hidden;
+        min-height:350px;
+    }
+    #tecnologia img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        display:block;
+    }
+   footer a{
+    margin-left: 0.4em;
+   }
+   footer{
+    display: flex;
+    justify-content: flex-end;
+   }
+}
+
+/* DESKTOP */
+@media screen and (min-width:1200px){
+    nav a{
+        color:white;
+        padding:0.5em 1em;
+        border:1px solid white;
+        border-radius:2em;
+        transition:all 0.3s ease;
+    }
+    nav a:hover{
+        background-color:white;
+        color:#0397d6;
+        box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    }
+     #tecnologia{
+        grid-column:3;
+        grid-row:2;
+    }
+    #portada div{
+        text-align: left;
+        padding-left: 3em;
+        font-size: 2em;
+        color: white;
+    }
+    #formulario{
+        width:30%;
+        max-width:450px;
+        position:relative;
+        margin-top:-8em;
+        margin-left:auto;
+        margin-right:8%;
+        z-index:10;
+        border-radius: 2em;
+        text-align: center;
+    }
+    #formulario input, #formulario select{
+        width: 100%;
+    }
+    #formulario button{
+       margin: 0 50% 0 40%;
+    }
+
+    #informacion{
+        grid-template-columns:1fr 1fr 1fr 1fr;
+    }
+    #informacion article:nth-of-type(4){
+        grid-template-rows: 2fr;
+    }
+    #informacion article:nth-of-type(3){
+       grid-column: 1/2;
+       grid-row: 2/3;
+    }
+    .datos{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+    }
+    #educacion{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+    }
+    .contenedor-cards{
+       display: flex;
+       flex-wrap: wrap;
+       flex-direction: row;
+       justify-content: center;
+    }
+    .contenedor-cards article{
+        width: 30%;
+    }
+    #informacion article div h3:nth-of-type(4){
+        font-size: 90em;
+    }
+  #tabletflex{
+    display:block;
+  }
+  img.noaparece{
+    display: block;
+  }
+  footer a{
+    margin-left: 0.4em;
+   }
+   footer{
+    display: flex;
+    justify-content: flex-end;
+   }
+  #wpp{
+    width: 50px;
+    height: auto;
+  }
+}
+
